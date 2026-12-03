@@ -204,7 +204,19 @@ text-decoration: underline;
             justify-content: center; 
             flex-direction: row; 			
             align-items: center;           
-	        }			
+	        }	
+ .container-flex-col {
+            border: 0px solid white;
+            display: flex;
+            justify-content: center; 
+            flex-direction: column; 			
+            align-items: center;           
+	        }	
+   .container-normal {
+            border: 1px solid white;
+            
+                      
+	        }								
 
 		
 	.top-position {
@@ -1258,16 +1270,19 @@ input[type=submit]:hover {
 	   <div class="top-div">_______________________________________________________________________________________</div>
 	     
 	 <div class="container-normal" style="background-image: url('330px-DmhImg3333.jpg');" >
-		        	  
+	  <div class="container-flex-col">	        	  
 	   <div class = "w3-txt-1" >My Contact</div>       
    		        
 		  <div class="gap4vh"></div> 
 		   <img class="w5-img1" src="330px-A_Woman_Receiving_a_Takeaway_Order_on_her_Phone.jpg" alt="Description">
 	   <div class="gap1vh"></div>
-		  <p class="common-attr-lnk">Image by <a href="https://commons.wikimedia.org/wiki/File:A_Woman_Receiving_a_Takeaway_Order_on_her_Phone.jpg">Meanwell Packaging</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons</p>
+		  <p class="common-attr-lnk">Image by <a href="https://commons.wikimedia.org/wiki/File:A_Woman_Receiving_a_Takeaway_Order_on_her_Phone.jpg">Meanwell Packaging</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons
+		  </p>
+		</div>  
         <div class="gap6vh"></div>
         
-		
+		<div class="container-flex-row" style="border: 0.2px solid white; ">
+		<div>
 		 
 		<a href="tel:+16479866432" class="call-btn" style="border: 0.2px solid white; padding: 1px;" >
             <span class="call-icon" style="color: #57afdb; font: 20px;">☎</span>
@@ -1306,8 +1321,14 @@ input[type=submit]:hover {
         </svg>
         <span  class="w3-txt-2" >Follow me at LinkedIn</span>		
     </a>
+	</div>
+	 <div id = "flower-row" style="display: block;">
+		<img  src="whiterose-nb-AI-new.png" alt="Descr">
+        </div>
+	
+	</div>
      <div class="gap2vh"></div>
-	 <div id = "flower-con" style="display: block;">
+	 <div id = "flower-con" style="display: block; margin: 0 auto;">
 		<img  src="whiterose-nb-AI-new.png" alt="Descr">
         </div>
 
